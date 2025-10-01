@@ -1,0 +1,27 @@
+# macOS
+.DS_Store
+
+# Python / virtual environments
+__pycache__/
+*.py[cod]
+*.pyo
+venv/
+.venv/
+env/
+
+# Logs
+*.log
+
+# Database / migrations
+*.sqlite3
+*.db
+migrations/
+
+# Large files / datasets / models
+*.zip
+*.rar
+*.tar.gz
+*.csv
+*.h5
+*.pkl
+
